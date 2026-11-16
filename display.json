@@ -1,0 +1,10 @@
+{
+  "name": "Edit & Scene Cut Event Logger",
+  "icon": "\ud83d\udcdd",
+  "group": "Test & Measurement",
+  "subGroup": "Quality & Detection",
+  "description": "Real-time scene cut and shot boundary event logger with timestamped cut history, tempo tracking (cuts/min), and event export.",
+  "app": "APK:Softapps/TEST/TEST.VIDEO.EditLog/index.html",
+  "topic": "APK.audio/Test/EditLog",
+  "autostart": false
+}
