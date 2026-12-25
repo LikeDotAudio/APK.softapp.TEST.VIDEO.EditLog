@@ -1,5 +1,7 @@
 # Notes & Ideas: Edit & Scene Cut Event Logger
 
 <!-- wiki:index -->
-_Nothing filed here yet._
+| Page | What |
+|---|---|
+| [DEVELOPMENT-IDEAS.md](DEVELOPMENT-IDEAS.md) | Development ideas: TEST.VIDEO.EditLog |
 <!-- /wiki:index -->
